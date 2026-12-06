@@ -1,0 +1,11 @@
+# Output files - recreated by running the scripts (see README)
+Lineplan_manual*.txt
+Lineplanbest.txt
+Lineplan_bestKPI*.txt
+results_table.csv
+best_per_kpi_steps.csv
+
+# Editor / OS files
+.vscode/
+.DS_Store
+*.swp
